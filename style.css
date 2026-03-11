@@ -1,0 +1,167 @@
+/* Color Palette: 
+   Mint: #B2D8D8
+   Rose: #FFD1DC
+   Vanilla: #FFF9E3
+   Text: #4A4A4A
+*/
+/* Color Palette Recap: Mint: #B2D8D8, Rose: #FFD1DC, Vanilla: #FFF9E3 */
+
+/* The Title Heading inside the Main Section */
+.main h2 {
+    font-family: 'Arial Black', sans-serif;
+    font-size: 2.5rem;
+    color: #4A4A4A;
+    text-transform: uppercase;
+    letter-spacing: 2px;
+    margin-bottom: 5px;
+    position: relative;
+    display: inline-block;
+}
+
+/* The Decorative Underline for the Heading */
+.main h2::after {
+    content: "";
+    display: block;
+    width: 100%;
+    height: 8px;
+    background-color: #B2D8D8; /* Mint */
+    position: absolute;
+    bottom: 5px;
+    left: 0;
+    z-index: -1; /* Places underline slightly behind text */
+    border-radius: 5px;
+    opacity: 0.6;
+}
+
+.selling-tagline {
+    font-size: 1.3rem;
+    font-weight: 600;
+    color: #4A4A4A; /* Darker text for better contrast on Mint */
+    background: rgba(255, 255, 255, 0.4); /* Soft glow effect */
+    display: inline-block;
+    padding: 5px 20px;
+    border-radius: 30px;
+    margin-top: 10px;
+}
+
+/* The Subtitle (Date/Description) */
+.main h5 {
+    font-family: 'Segoe UI', sans-serif;
+    color: #e5a9b8; /* Darker Rose */
+    font-style: italic;
+    margin-top: 0;
+    margin-bottom: 30px;
+    font-weight: 400;
+}
+
+/* Styling the "Bible Verse" label */
+.main p:first-of-type {
+    font-weight: bold;
+    color: #B2D8D8;
+    text-transform: uppercase;
+    margin-top: 30px;
+    font-size: 0.9rem;
+    letter-spacing: 1px;
+}
+
+/* The Container for the iframe */
+.Contenting {
+    border: 8px solid #FFF9E3; /* Vanilla border */
+    outline: 2px solid #FFD1DC; /* Rose outer line */
+    border-radius: 15px;
+    box-shadow: 0 10px 20px rgba(0,0,0,0.05);
+    overflow: hidden; /* Keeps corners rounded */
+    background: white;
+}
+
+* {
+    box-sizing: border-box;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+body {
+    margin: 0;
+    color: #4A4A4A;
+}
+
+/* Header Section */
+.header {
+    padding: 30px;
+    text-align: center;
+    background: #B2D8D8; /* Mint */
+    color: white;
+}
+
+.header h1 {
+    font-size: 3rem;
+    letter-spacing: 5px;
+    margin-bottom: 10px;
+}
+
+/* Navigation Bar */
+.navbar {
+    display: flex;
+    background-color: #4A4A4A; /* Dark contrast for readability */
+    position: sticky;
+    top: 0;
+    z-index: 100;
+}
+
+.navbar a {
+    color: white;
+    padding: 14px 20px;
+    text-decoration: none;
+    text-align: center;
+    flex-grow: 1;
+}
+
+.navbar a:hover {
+    background-color: #FFD1DC; /* Rose */
+    color: #4A4A4A;
+}
+
+/* Main Layout */
+.row {
+    display: flex;
+    flex-wrap: wrap;
+    background-color: rgba(255, 255, 255, 0.8); /* Slight transparency for background image */
+}
+
+/* Sidebar */
+.side {
+    flex: 30%;
+    background-color: #FFF9E3; /* Vanilla */
+    padding: 20px;
+    text-align: center;
+}
+
+/* Main Content */
+.main {
+    flex: 70%;
+    background-color: white;
+    padding: 20px;
+}
+
+/* iframe Container */
+.Contenting {
+    border: 5px solid #FFD1DC;
+    border-radius: 10px;
+    overflow: hidden;
+    margin-bottom: 20px;
+}
+
+/* Footer */
+.footer {
+    padding: 30px;
+    text-align: center;
+    background: #B2D8D8;
+    margin-top: 10px;
+
+}
+
+/* Responsive Layout */
+@media screen and (max-width: 700px) {
+    .row, .navbar {
+        flex-direction: column;
+    }
+}

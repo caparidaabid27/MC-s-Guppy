@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <title>Products - MC GUPPY</title>
+        <style>
+            body {
+                background-color: #FFF9E3; /* Vanilla Pastel */
+                font-family: 'Segoe UI', sans-serif;
+                margin: 0;
+                padding: 20px;
+                text-align: center;
+            }
+
+            h1 {
+                color: #B2D8D8; /* Mint Pastel */
+                font-size: 3rem;
+                letter-spacing: 5px;
+                margin-bottom: 40px;
+            }
+
+            /* Container for all products */
+            .gallery-container {
+                display: flex;
+                justify-content: center;
+                align-items: flex-start;
+                flex-wrap: wrap;
+                gap: 30px;
+                max-width: 1200px;
+                margin: 0 auto;
+            }
+
+            /* Individual Card for Image + Name */
+            .product-card {
+                display: flex;
+                flex-direction: column;
+                align-items: center;
+            }
+
+            /* Style for the Name above the image */
+            .product-name {
+                background-color: #FFD1DC; /* Rose Pastel */
+                color: #4A4A4A;
+                padding: 5px 15px;
+                border-radius: 10px 10px 0 0; /* Rounded top corners */
+                font-weight: bold;
+                font-size: 1.1rem;
+                margin-bottom: -5px; /* Pulls image and name closer */
+                z-index: 1;
+                box-shadow: 4px 0px 0px #B2D8D8;
+            }
+
+            /* Image Styling */
+            .product-card img {
+                width: 350px;
+                height: 250px;
+                object-fit: cover;
+                border: 4px solid #FFD1DC; /* Rose Pastel */
+                border-radius: 20px;
+                box-shadow: 6px 6px 0px #B2D8D8; /* Mint Shadow */
+                cursor: pointer;
+                transition: all 400ms ease-in-out;
+            }
+
+            .product-card img:hover {
+                transform: scale(1.05);
+                box-shadow: 10px 10px 0px #e5a9b8;
+            }
+
+            @media (max-width: 600px) {
+                .product-card img { width: 300px; height: auto; }
+            }
+        </style>
+    </head>
+    <body>
+
+        <h1>PRODUCT</h1>
+
+        <div class="gallery-container">
+            
+            <div class="product-card">
+                <span class="product-name">Purple Ivory Halfmoon</span>
+                <img src="images/1.jpg" alt="Purple Ivory Halfmoon">
+            </div>
+
+            <div class="product-card">
+                <span class="product-name">Neon Blue Tuxedo</span>
+                <img src="images/2.jpg" alt="Blue Tuxedo">
+            </div>
+
+            <div class="product-card">
+                <span class="product-name">Golden Tiger</span>
+                <img src="images/3.jpg" alt="Golden Tiger">
+            </div>
+
+            <div class="product-card">
+                <span class="product-name">Platinum White</span>
+                <img src="images/5.jpg" alt="Platinum White">
+            </div>
+
+            <div class="product-card">
+                <span class="product-name">Full Black Moscow</span>
+                <img src="images/6.jpg" alt="Full Black">
+            </div>
+
+            <div class="product-card">
+                <span class="product-name">Cobra Blue Ribbon</span>
+                <img src="images/Cobra blue.jpg" alt="Cobra Blue">
+            </div>
+
+        </div>
+
+    </body>
+</html>
